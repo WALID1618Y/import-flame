@@ -1,0 +1,7 @@
+node_modules/
+dist/
+.tmp-test/
+*.tsbuildinfo
+*.html
+.DS_Store
+Thumbs.db
